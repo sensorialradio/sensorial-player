@@ -19,9 +19,9 @@ Play the music on your card, see the BPM and key of every track, and press one b
 
 ## Screenshots
 
-![A recorded DJ set playing on the TrimUI Brick Pro, filmed from its screen](images/live-feed.jpg)
+![The live feed screen of Sensorial Player, with a DJ set playing](images/live-feed.jpg)
 
-*The live feed on a TrimUI Brick Pro: a DJ set from Sensorial Radio, filmed from the real screen.*
+*The live feed in Sensorial Player.*
 
 | Your music | Now playing |
 |---|---|
