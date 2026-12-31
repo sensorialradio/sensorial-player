@@ -8,8 +8,6 @@ Play the music on your card, see the BPM and key of every track, and press one b
 
 **[Download the latest version](https://github.com/sensorialradio/sensorial-player/releases/latest)** · [Listen on the web](https://sensorialradio.net)
 
-*The first download is in its last round of testing and will be up here soon.*
-
 ## What it does
 
 - **Opens in your music folder.** Your folders and files, nothing else to learn.
@@ -73,6 +71,8 @@ To update, copy the new files over the old ones. Your music isn't touched.
 **The console plays music by itself when it starts.** That's the menu music of Knulli, which found your songs. Press START in the main menu, open Sound Settings and turn Frontend Music off.
 
 **The radio or the video doesn't start.** Check the Wi-Fi in the Knulli menu, and give it about 15 seconds to connect.
+
+**The live feed freezes.** The Wi-Fi probably dropped for a moment. Press A twice to reconnect.
 
 **A song shows no BPM yet.** The player measures one track at a time, and stops while the radio or the video is on. The song you're playing goes first.
 
