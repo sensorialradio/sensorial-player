@@ -15,6 +15,7 @@ Play the music on your card, see the BPM and key of every track, and press one b
 - **Sensorial Radio on one button.** Press Y from anywhere.
 - **Live feed.** Live DJ sets as video. Between shows it plays recorded sets, in step with the website, and switches to LIVE by itself when a show starts.
 - **Today's lineup**, in New York time.
+- **The Sensorial opening**, like on the website. Any button skips it.
 - **Screen off.** The music keeps playing.
 
 ## Screenshots
@@ -30,6 +31,10 @@ Play the music on your card, see the BPM and key of every track, and press one b
 | Sensorial Radio | On air |
 |---|---|
 | ![Radio, live feed and today's lineup](images/station.png) | ![The radio playing, with the name of the track](images/radio.png) |
+
+| The opening |
+|---|
+| ![The word SENSORIAL over an orange bar, on black](images/opening.png) |
 
 ## What you need
 
@@ -72,7 +77,7 @@ To update, copy the new files over the old ones. Your music isn't touched.
 
 **The radio or the video doesn't start.** Check the Wi-Fi in the Knulli menu, and give it about 15 seconds to connect.
 
-**The live feed freezes.** The Wi-Fi probably dropped for a moment. Press A twice to reconnect.
+**The live feed freezes.** The Wi-Fi probably dropped for a moment. The player rejoins by itself after a few seconds.
 
 **A song shows no BPM yet.** The player measures one track at a time, and stops while the radio or the video is on. The song you're playing goes first.
 
@@ -90,7 +95,7 @@ Made for [Sensorial Radio](https://sensorialradio.net), New York, by CYLO CARL.
 
 The audio engine is from [Audiofilus](https://github.com/juanvillacortac/audiofilus) by Juan Villacorta, used under the MIT license. Thank you, Juan. This is a separate project, so please report problems with this player here and not there.
 
-The typeface is Instrument Sans, under the SIL Open Font License.
+The typefaces are Instrument Sans, Anton and Space Mono, under the SIL Open Font License.
 
 ## License
 
